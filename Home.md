@@ -1,1 +1,0 @@
-![](http://www.imagenonline.com/show.php?id=10260)
